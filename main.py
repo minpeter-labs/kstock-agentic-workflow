@@ -28,8 +28,8 @@ import urllib.request
 # ─── Configuration ──────────────────────────────────────────────────────────
 
 API_KEY = os.environ.get("OPENAI_API_KEY", "")
-DEFAULT_MODEL = "gpt-4o-mini"
-API_URL = "https://api.openai.com/v1/chat/completions"
+DEFAULT_MODEL = os.environ.get("KSTOCK_MODEL", "gpt-4o-mini")
+API_URL = os.environ.get("KSTOCK_API_URL", "https://api.openai.com/v1/chat/completions")
 
 # ─── Terminal Colors ────────────────────────────────────────────────────────
 
